@@ -4,3 +4,5 @@
 
 每个 Skill 一个文件夹，里面至少有一个 `SKILL.md`：开头写清楚什么时候用，正文写怎么做。
 任何能读文件的 Agent 都可以直接读取使用；Claude Code 会通过 `bin/setup.sh` 链接到全局 skills 自动触发。
+
+新增 Skill 后提交并推送到本仓库，各端下次开会话自动取得。
