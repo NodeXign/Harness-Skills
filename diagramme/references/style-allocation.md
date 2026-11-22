@@ -1,14 +1,16 @@
 # 风格配比与项目记录
 
-目标来源：J7 于 2026-11-22 指定。Life 为 Notionaly 50%、Diagram Design 40%、Hairline 10%；Business 为 0%、80%、20%。这是主导风格的产出组合目标，不是随机选中的概率，也不是单图混合参数。
+目标来源：J7 于 2026-11-22 指定。Life 为 Notionaly 40%、Diagram Design 20%、Hairline 40%；Business 为 0%、80%、20%。这是主导风格的产出组合目标，不是随机选中的概率，也不是单图混合参数。
 
 ## 多图批次
 
 统计单位是独立表达的一张图/一页图文；同一图的 HTML、SVG、PNG、修订版合计一次。先按总数乘权重，向下取整，再将剩余名额按小数余数从大到小分配；同余时按本领域表中较高权重优先，再按 Notionaly、Diagram Design、Hairline 排序。
 
-- Life 10 张：5 Notionaly + 4 Diagram Design + 1 Hairline。
+- Life 10 张：4 Notionaly + 2 Diagram Design + 4 Hairline。
 - Business 10 张：8 Diagram Design + 2 Hairline；5 张：4 + 1。
-- Life 3 张：2 Notionaly + 1 Diagram Design；不能因此声称实现了精确的 50/40/10。
+- Life 5 张：2 Notionaly + 1 Diagram Design + 2 Hairline；Life 3 张：各 1 张；不能因此声称实现了精确的 40/20/40。
+
+Life 页序：首页优先 Notionaly 或 Hairline；讲具体内容的中间页通常用 1–2 张 Diagram Design。5 页可采用 Notionaly → Hairline → Diagram Design → Notionaly → Hairline，顺序随叙事调整。少量预览只代表已选样页，不能视作整组达标。
 
 先检查内容能否支撑分配。可以调整题材表达使风格有实质作用；不改事实，不牺牲可读性。如果 Hairline 不适合本批内容或组件不可用，说明实际配比和原因，不虚假标注达标。
 
