@@ -18,4 +18,4 @@ Hairline 管等轴测与物件线稿。统一投影方向与线宽，轮廓清�
 
 ## 小红书 / Life 系列固定模板
 
-制作 3:4 竖版 Life / 小红书系列图文时，复用 `~/AI-Harness/templates/diagramme-xhs/card-shell.html`、`tone-and-caption.md` 与 `render.mjs`。左下角页脚只写作品主题，不得印入口吻或受众指令；HTML 源文件保留在输出目录或 `src/` 子目录中以支持后续修改。
+制作 3:4 竖版 Life / 小红书系列图文时，复用 `~/AI-Harness/templates/diagramme-xhs/card-shell.html`、`tone-and-caption.md` 与 `render.mjs`（跨平台/新 Agent 单文件复刻入口为 `PORTABLE_SPEC.md`）。每页品牌页眉必须包含左上角黑色胶囊按钮 **`人在坡岛`** 与右上角 **`Stay SG`** Logo；左下角页脚只写作品主题，不得印入口吻或受众指令；HTML 源文件保留在输出目录或 `src/` 子目录中以支持后续修改。
