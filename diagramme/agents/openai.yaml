@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagramme"
+  short_description: "按个人与公司工作配比组合三种图文风格，制作插画、逻辑图与交互图"
+  default_prompt: "使用 $diagramme，根据当前工作领域和内容选择风格，制作可编辑图文。"
