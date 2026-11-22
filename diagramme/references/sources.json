@@ -1,0 +1,32 @@
+{
+  "installed_on": "2026-11-12",
+  "components": [
+    {
+      "repository": "https://github.com/cathrynlavery/diagram-design",
+      "source_path": "skills/diagram-design",
+      "installed_name": "diagram-design"
+    },
+    {
+      "repository": "https://github.com/niyamvora/niyam-notionaly",
+      "source_path": "skill",
+      "installed_name": "niyam-notionaly-illustrations"
+    },
+    {
+      "repository": "https://github.com/niyamvora/niyam-notionaly",
+      "source_path": "infographic",
+      "installed_name": "niyam-notionaly-infographic"
+    },
+    {
+      "repository": "https://github.com/lucasmarkes/hairline",
+      "source_path": "skills/hairline-create",
+      "installed_name": "hairline-create"
+    },
+    {
+      "repository": "https://github.com/lucasmarkes/hairline",
+      "source_path": "skills/hairline-adopt",
+      "installed_name": "hairline-adopt"
+    }
+  ],
+  "updated_on": "2026-11-22",
+  "resolution": "Resolve installed_name under available agent skill roots; sibling directories are not assumed."
+}
