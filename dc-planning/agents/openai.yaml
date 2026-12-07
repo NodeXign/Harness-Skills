@@ -1,0 +1,4 @@
+interface:
+  display_name: "数据中心规划与容量策略"
+  short_description: "选址、容量面积计算、能源冷却与基础设施接口的证据化规划"
+  default_prompt: "使用 $dc-planning，从规划师与基础设施工程师角度审查这个项目，输出场地约束、参数缺口、设施接口和推进条件。"

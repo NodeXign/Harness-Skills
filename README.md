@@ -10,3 +10,9 @@
 ## Diagramme
 
 读取 [diagramme/SKILL.md](diagramme/SKILL.md)。Life：Notionaly 40%、Diagram Design 20%、Hairline 40%；Business：0%、80%、20%。[j7-diagram](j7-diagram/SKILL.md) 保留旧入口。上游组件单独安装，见 sources.json；不把规则同步等同于工具可用。
+
+## Data centre planning
+
+Read [dc-planning/SKILL.md](dc-planning/SKILL.md), version 2.1.0 (2026-12-07). Includes site screening, capacity and energy scenarios, rack-to-land arithmetic, spatial benchmark checks, ROW and community interfaces. Source ranges remain unverified scenarios unless supported by project evidence. Six arithmetic regression checks and skill format validation passed; no engineering or regulatory approval is implied.
+
+For existing devices, link or copy this folder into the tool's skill directory after preserving any older local version. A repository pull updates the shared library; tools with an independent copy need that copy updated separately. Never replace a locally edited skill silently.
