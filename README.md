@@ -16,3 +16,7 @@
 Read [dc-planning/SKILL.md](dc-planning/SKILL.md), version 2.1.0 (2026-12-07). Includes site screening, capacity and energy scenarios, rack-to-land arithmetic, spatial benchmark checks, ROW and community interfaces. Source ranges remain unverified scenarios unless supported by project evidence. Six arithmetic regression checks and skill format validation passed; no engineering or regulatory approval is implied.
 
 For existing devices, link or copy this folder into the tool's skill directory after preserving any older local version. A repository pull updates the shared library; tools with an independent copy need that copy updated separately. Never replace a locally edited skill silently.
+
+## Diagramme XHS Video
+
+读取 [diagramme-xhs-video/SKILL.md](diagramme-xhs-video/SKILL.md)。小红书 3:4 竖版产品演示与活动复盘短视频制作技能；默认接入 ElevenLabs 专属克隆音色（`BaSZAdVTmCUQq0RUuJbo`，密钥放 `~/AI-Harness/local/tts.env`），支持已有音频复用（`files` / `--skip-tts`）、本机 Apple Silicon 克隆（`mlx-qwen3`）与 `edge_tts` 兜底，以及 `--tts-only` 两步省额度时间轴校准。
