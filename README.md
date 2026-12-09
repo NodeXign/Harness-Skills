@@ -20,3 +20,11 @@ For existing devices, link or copy this folder into the tool's skill directory a
 ## Diagramme XHS Video
 
 读取 [diagramme-xhs-video/SKILL.md](diagramme-xhs-video/SKILL.md)。小红书 3:4 竖版产品演示与活动复盘短视频制作技能；默认接入 ElevenLabs 专属克隆音色（`BaSZAdVTmCUQq0RUuJbo`，密钥放 `~/AI-Harness/local/tts.env`），支持已有音频复用（`files` / `--skip-tts`）、本机 Apple Silicon 克隆（`mlx-qwen3`）与 `edge_tts` 兜底，以及 `--tts-only` 两步省额度时间轴校准。
+
+## Visual reference extraction
+
+Read [extract-taste/SKILL.md](extract-taste/SKILL.md) to turn a website, image, video, app or PDF into a measured, editable code canvas, then carry its visual language into a new piece. Measurement uses Node.js 18+ and Chromium when available. Upstream: [ibelick/skills](https://github.com/ibelick/skills).
+
+## E-books
+
+Read [zlib/SKILL.md](zlib/SKILL.md) to search Z-Library, [metadata/SKILL.md](metadata/SKILL.md) to edit local e-book metadata, and [kindle/SKILL.md](kindle/SKILL.md) to send a local book to Kindle. The zlib CLI and a user-owned account login are separate prerequisites; Kindle and WeRead delivery need their own configuration. Keep account sessions and mail credentials out of this repository. Upstream: [heartleo/zlib](https://github.com/heartleo/zlib).
