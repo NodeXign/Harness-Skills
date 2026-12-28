@@ -1,0 +1,4 @@
+interface:
+  display_name: "Travel Film"
+  short_description: "把旅行照片和视频做成电影感影片，含 3D 运镜、路线地图和整首歌配乐"
+  default_prompt: "用 $travel-film 把这个旅行素材文件夹做成一支影片，先盘点素材并告诉我还缺什么。"
