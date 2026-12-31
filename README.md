@@ -9,7 +9,7 @@
 
 ## Diagramme
 
-读取 [diagramme/SKILL.md](diagramme/SKILL.md)。Life：Notionaly 40%、Diagram Design 20%、Hairline 40%；Business：0%、80%、20%。[j7-diagram](j7-diagram/SKILL.md) 保留旧入口。上游组件单独安装，见 sources.json；不把规则同步等同于工具可用。
+读取 [diagramme/SKILL.md](diagramme/SKILL.md)。Life：Notionaly 40%、Diagram Design 20%、Hairline 40%；Business：0%、80%、20%。旧名 j7-diagram 已并入本技能，不再单独保留入口。上游组件单独安装，见 sources.json；不把规则同步等同于工具可用。
 
 ## Data centre planning
 
